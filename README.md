@@ -319,6 +319,8 @@ focus      : Scalable Web Apps · Intelligent Systems · Open Source
 
 
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=dhairyagothi&theme=0)](https://git-wrapped.com/profiles/dhairyagothi)
+
 ---
 
 <div align="center">
